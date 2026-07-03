@@ -1,0 +1,205 @@
+*{
+    margin : 0;
+    padding : 0;
+    box-sizing : border-box;
+}
+
+/* ================================
+    ヘッダー
+================================== */
+.hd{
+    width : 100%;
+    background-color : #111827;
+    padding : 15px 0;
+}
+
+.hd-container{
+    padding : 20px;
+}
+
+.hd-title{
+    font-size : 20px;
+    font-weight : bold;
+    color : #f3f4f6;
+}
+
+/* ================================
+    メインビジュアル
+================================== */
+.main{
+    width : 100%;
+    background-color : #030712;
+    height : 550px;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+}
+
+.main-container{
+    text-align : center;
+}
+
+.main-title{
+    font-size : 40px;
+    font-weight : bold;
+    color : #ffffff;
+}
+
+.main-btn{
+    display : inline-block;
+    color : #ffffff;
+    background-color : #06b6d4;
+    padding : 12px 30px;
+    border-radius : 9999px;
+    text-decoration : none;
+    margin-top : 20px;
+    transition : all 0.3s ease;
+}
+
+.main-btn:hover{
+    background-color : #70c4d3;
+    transform : translateY(-2px);
+}
+
+/* ================================
+    製品仕様
+================================== */
+.spec{
+    width : 100%;
+    background-color : #1f2937;
+    padding : 60px 0;
+}
+
+.spec-container{
+    text-align : center;
+}
+
+.spec-title{
+    font-size : 24px;
+    color : #ffffff;
+    padding-bottom : 20px;
+}
+
+.spec-text{
+    padding : 0 20px;
+    font-size : 16px;
+    color : #9ca3af;
+    line-height : 1.8;
+}
+
+/* ================================
+    3つの圧倒的な強み
+================================== */
+.features{
+    width : 100%;
+    background-color : #030712;
+    padding : 80px 20px;
+}
+
+.features-container{
+    text-align : center;
+}
+
+.features-title{
+    font-size : 26px;
+    font-weight : bold;
+    color : #ffffff;
+    padding-bottom : 15px;
+}
+
+.features-flex{
+    display : flex;
+    justify-content : center;
+    flex-direction : column;
+}
+
+.features-card{
+    padding : 10px;
+    margin : 10px;
+    background-color : #1f2937;
+    border-radius : 8px;
+    flex : 1;
+}
+
+.features-num{
+    color : #06b6d4;
+    font-size : 28px;
+    padding-bottom : 15px;
+}
+
+.features-subtitle{
+    color : #ffffff;
+    padding-bottom : 15px;
+}
+
+.features-text{
+    color : #ffffff;
+}
+
+/* ================================
+    購入セレクション
+================================== */
+.buy{
+    width : 100%;
+    background-color : #1f2937;
+    padding : 70px 0;
+}
+
+.buy-container{
+    text-align : center;
+}
+
+.buy-title{
+    font-size : 18px;
+    color : #ffffff;
+}
+
+.buy-text{
+    font-size : 22px;
+    font-weight : bold;
+    color : #ffffff;
+    padding-top : 10px;
+}
+
+.buy-btn{
+    display : inline-block;
+    background-color : #06b6d4;
+    color : #ffffff;
+    padding : 15px 40px;
+    margin-top : 15px;
+    border-radius : 9999px;
+    text-decoration : none;
+    box-shadow : 0 0 20px #00ffff;
+    transition : all 0.3s ease;
+}
+
+.buy-btn:hover{
+    color : #000000;
+    background-color : #ffffff;
+    box-shadow : 0 0 30px #ffffff;
+    transform : scale(1.05);
+}
+
+/* ================================
+    フッター
+================================== */
+.ft {
+    width: 100%;
+    padding: 30px 20px;
+    background-color: #333333;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #aaaaaa;
+    margin: 0;
+}
+
+/* ================================
+    メディアクエリ
+================================== */
+@media(min-width :768px){
+    .features-flex{
+        flex-direction : row;
+    }
+}
